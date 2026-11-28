@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>sortscope · sorting visualizer</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="field" aria-hidden="true"></div>
+<main class="app">
+<header><div class="brand"><span class="bars"><i></i><i></i><i></i><i></i></span><div><h1>sortscope</h1><p>Watch sorting algorithms work</p></div></div>
+<button id="theme" aria-label="Toggle theme"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button></header>
+<section class="card ctl"><div class="pills" id="algos"></div>
+<div class="row"><label>Data<select id="kind"><option value="random">Random</option><option value="reversed">Reversed</option><option value="nearly">Nearly sorted</option><option value="sorted">Sorted</option></select></label><label>Size <b id="on"></b><input id="n" type="range" min="12" max="160" value="72"></label><label>Speed<input id="sp" type="range" min="1" max="60" value="12"></label><div class="btns"><button class="go" id="play">Play</button><button class="ghost" id="step">Step</button><button class="ghost" id="reset">Shuffle</button></div></div></section>
+<section class="card stage"><canvas id="cv"></canvas><div class="stats"><div><small>Algorithm</small><b id="sa"></b><span id="sb"></span></div><div><small>Comparisons</small><b id="sc">0</b></div><div><small>Swaps</small><b id="ss">0</b></div><div><small>Writes</small><b id="sw">0</b></div><div><small>Progress</small><b id="sp2">0%</b></div></div></section>
+</main><script type="module" src="app.js"></script></body></html>

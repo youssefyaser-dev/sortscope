@@ -1,0 +1,1 @@
+{ "name": "sortscope", "version": "1.0.0", "description": "Sorting algorithm visualizer. Algorithms are generators that yield compare, swap and write steps which the canvas replays.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8832" }, "license": "MIT" }
